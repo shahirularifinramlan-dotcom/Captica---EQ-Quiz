@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CaptiQa • EQ Booth Quiz • #CapticaEQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="brand">
+      <img src="assets/logo.png" alt="CaptiQa logo" class="logo"/>
+      <div class="brand-text">
+        <h1>CaptiQa EQ Booth Quiz</h1>
+        <p class="tag">Discover your EQ persona instantly • <strong>#CapticaEQ</strong></p>
+      </div>
+    </header>
+
+    <!-- PAGE: INTRO -->
+    <section id="page-intro" class="card page active">
+      <h2>Welcome</h2>
+      <p class="sub">Answer 15 short statements on a 1–5 scale. You'll see your EQ persona and a score breakdown immediately.</p>
+      <button id="startBtn" class="btn">Start</button>
+    </section>
+
+    <!-- PAGE: QUIZ -->
+    <section id="page-quiz" class="card page">
+      <div class="header-row">
+        <h2>Answer the statements</h2>
+        <div class="scale-key">
+          <div><span>1</span>Strongly Disagree</div>
+          <div><span>2</span>Disagree</div>
+          <div><span>3</span>Neutral</div>
+          <div><span>4</span>Agree</div>
+          <div><span>5</span>Strongly Agree</div>
+        </div>
+      </div>
+
+      <form id="eqForm" class="quiz-form" novalidate>
+        <div id="questions"></div>
+        <div class="actions">
+          <button type="submit" class="btn">See My Result</button>
+          <button type="button" id="cancelBtn" class="btn secondary">Cancel</button>
+        </div>
+      </form>
+      <div id="toast" class="toast hidden">Please answer all statements.</div>
+    </section>
+
+    <!-- PAGE: RESULT -->
+    <section id="page-result" class="card page">
+      <div class="result-head">
+        <img src="assets/logo.png" alt="CaptiQa logo" class="logo small"/>
+        <div>
+          <h2>Your EQ Persona</h2>
+          <p class="muted">Branded by CaptiQa • #CapticaEQ</p>
+        </div>
+      </div>
+      <p id="personaTitle" class="persona-title"></p>
+      <p id="personaDesc" class="persona-desc"></p>
+
+      <div id="breakdown" class="breakdown"></div>
+
+      <div class="share">
+        <button id="copyBtn" class="btn tertiary">Copy my result</button>
+        <span id="copyToast" class="copy-toast hidden">Copied!</span>
+      </div>
+
+      <div class="actions">
+        <button id="retakeBtn" class="btn">Retake Quiz</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>© 2025 CaptiQa • Executive Excellence • EQ Awareness Booth</small>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
